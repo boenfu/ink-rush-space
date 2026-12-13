@@ -1,0 +1,46 @@
+app:
+  id: "7718349729477771279"
+  name: 墨浪突袭
+  slogan: 指尖画出图案，双拳轰出激光，在彩墨飞溅的港湾里冲击新纪录！
+  description: |-
+    戴上头显，港湾就在眼前。第一群墨鱼从远处游来，头顶的图案告诉你该用哪种弹。右手捏住画个小圆，松手装弹，左手瞄准后捏住连发。击破一只，墨汁会炸开、落进海里，染出一圈圈涟漪。留神那些收起触手的家伙，它们正准备把墨泡喷到你眼前！
+
+    - 画圆用爆破弹，画 V 打散射，画 Z 让电光在目标间跳跃。特殊弹用完后自动切换到无限水弹。
+    - 对准弱点攒满能量，双手握拳靠拢，左右横扫发射激光。收尾的冲击波还能再清一波。
+    - 遇到金冠团长和深海领主，先找对图案破盾。拦截墨泡也能得分。
+    - 第一发打出去才开始计时。每局 60 秒，跟着最后几声倒数，试试能不能刷新纪录。
+
+    不用手柄。首次进入有中文语音教学，注视菜单即可选择，也可以在首页切换左右手分工。
+  tags:
+    - vibelab_server_vibe_app_tag_action_shooter
+  category: game
+  icon: assets/icon.jpg
+  landscape: assets/landscape.jpg
+  detail_images:
+    - assets/detail-1.jpg
+    - assets/detail-2.jpg
+    - assets/detail-3.jpg
+    - assets/detail-4.jpg
+    - assets/detail-5.jpg
+  videos:
+    - file: assets/demo.mp4
+      cover: assets/demo-cover.jpg
+version:
+  name: V1.0.0
+  notes: |-
+    - 加入三种手绘弹药、六种墨鱼和双拳激光炮。
+    - 加入中文语音教学、注视菜单与惯用手切换。
+    - 加入临场倒计时、墨汁溅射和破纪录庆祝。
+    - 优化群怪连射和爆墨时的图形计算，预先加载短音效。
+  contact_email: ""
+  review_notes: ""
+build:
+  repo_url: https://github.com/boenfu/ink-rush-space
+  repo_visibility: public
+  tech_stack: android_spatial
+  ai_tool: Codex CLI
+  ai_model: GPT-6
+  features:
+    - hand_tracking
+    - eye_tracking
+  teammates: []
