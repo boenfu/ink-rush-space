@@ -1,0 +1,39 @@
+app:
+  id: '7718349729477771279'
+  name: 墨浪突袭
+  slogan: 一手画符，一手连射。攒满八格能量，双拳合拢，激光横扫夜市！
+  description: |-
+    灯笼刚亮，墨鱼就从两岸冒了出来。戴上 PICO Space Pro，盯住第一只墨鱼头顶的图案，右手在空中画个小小的 V，左手瞄准、捏住，三路散射就能拦住整排来客。想换手？在设置里就能切换。
+
+    画圆装填爆破弹，画 V 切换散射弹，画 Z 让电光在墨鱼之间跳跃。对准弱点开火，八格能量攒满后，双手握拳靠拢，转动双手就能把激光扫过整条水道。连破三只，还能短暂进入「火力全开」，尽情连射，不耗特殊弹。
+
+    想马上冲分，就来一局 45 秒的夜市快局。想换个风景，从落日港湾出发，穿过夜市水道，追上暴风云层里的章鱼列车，再潜入深海遗迹。每章 90 秒，三波来客过后，首领会接连变阵。
+
+    七项挑战等你来试。翻开图鉴，还能查到 31 种墨鱼的弱点和栖息地。限定访客只在特定航道偶尔现身，击破才能点亮。首次战胜章节首领并完成结算，还能解锁新配色和小桃讲述的港湾小剧场。
+  tags:
+    - vibelab_server_vibe_app_tag_action_shooter
+  category: game
+  icon: assets/icon.jpg
+  landscape: assets/landscape.jpg
+  detail_images:
+    - assets/detail-1.jpg
+    - assets/detail-2.jpg
+    - assets/detail-3.jpg
+    - assets/detail-4.jpg
+    - assets/detail-5.jpg
+  videos:
+    - file: assets/demo.mp4
+      cover: assets/demo-cover.jpg
+version:
+  name: V2.1.0
+  notes: 新增四章巡航、三阶段首领、七项挑战和 31 种墨鱼图鉴。夜市快局调整为 45 秒，四章各 90 秒，每章都有独立配乐。放宽画符起笔和收笔的捏合时机。同一局内，每成功画出同一种图案 5 次，对应弹种伤害提高 10 个百分点。调整菜单大小和距离，支持注视选中、捏合确认和握拳暂停。
+build:
+  repo_url: https://github.com/boenfu/ink-rush-space
+  repo_visibility: public
+  tech_stack: unity
+  ai_tool: Codex CLI
+  ai_model: GPT-6
+  features:
+    - hand_tracking
+    - eye_tracking
+  teammates: []
